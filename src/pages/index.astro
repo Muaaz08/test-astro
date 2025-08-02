@@ -1,0 +1,63 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ProductSection from '../components/ProductSection.astro';
+import Testimonials from '../components/Testimonials.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="ClothingCo - Browse our latest clothing collections">
+  <Header />
+  <Hero />
+  
+  <!-- Product Sections -->
+  <ProductSection 
+    category="men" 
+    title="Men's Collection" 
+    description="Discover comfortable and stylish clothing for men. From casual wear to formal attire, we have everything you need."
+  />
+  
+  <ProductSection 
+    category="women" 
+    title="Women's Collection" 
+    description="Explore our trendy women's fashion collection. Quality materials and modern designs that complement your style."
+  />
+  
+  <ProductSection 
+    category="kids" 
+    title="Kids' Collection" 
+    description="Fun and comfortable clothing for kids. Durable materials and playful designs that kids love to wear."
+  />
+  
+  <Testimonials />
+  <Footer />
+</Layout>
+
+<script>
+  // Add to cart functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const addToCartButtons = document.querySelectorAll('[data-product-id]');
+    
+    addToCartButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        const productId = this.getAttribute('data-product-id');
+        
+        // Show success message
+        const originalText = this.textContent;
+        this.textContent = 'Added!';
+        this.classList.add('bg-green-600');
+        this.classList.remove('bg-indigo-600', 'hover:bg-indigo-700');
+        
+        // Reset button after 2 seconds
+        setTimeout(() => {
+          this.textContent = originalText;
+          this.classList.remove('bg-green-600');
+          this.classList.add('bg-indigo-600', 'hover:bg-indigo-700');
+        }, 2000);
+        
+        console.log(`Product ${productId} added to cart`);
+      });
+    });
+  });
+</script>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "t1",
+    "name": "Sarah Johnson",
+    "initials": "SJ",
+    "feedback": "Amazing quality! The women's collection fits perfectly and the materials are so comfortable. Highly recommend!",
+    "rating": 5
+  },
+  {
+    "id": "t2",
+    "name": "Michael Chen",
+    "initials": "MC",
+    "feedback": "Great selection for men. The blazer I bought is perfect for both work and casual events. Excellent service!",
+    "rating": 5
+  },
+  {
+    "id": "t3",
+    "name": "Emma Rodriguez",
+    "initials": "ER",
+    "feedback": "My kids love their new clothes! The materials are durable and the designs are so cute. Will definitely shop again.",
+    "rating": 5
+  },
+  {
+    "id": "t4",
+    "name": "David Thompson",
+    "initials": "DT",
+    "feedback": "Fast shipping and excellent quality. The jeans fit perfectly and the price was reasonable. Great experience!",
+    "rating": 4
+  },
+  {
+    "id": "t5",
+    "name": "Lisa Wang",
+    "initials": "LW",
+    "feedback": "Beautiful dresses and the customer service was outstanding. I'm very happy with my purchase!",
+    "rating": 5
+  },
+  {
+    "id": "t6",
+    "name": "James Wilson",
+    "initials": "JW",
+    "feedback": "The hoodies are so comfortable and warm. Perfect for the winter season. Great value for money!",
+    "rating": 4
+  }
+] 

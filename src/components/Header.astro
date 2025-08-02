@@ -1,0 +1,92 @@
+---
+// Header component with navigation
+---
+
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="/" class="flex items-center">
+          <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-lg">C</span>
+          </div>
+          <span class="ml-2 text-xl font-bold text-gray-900">ClothingCo</span>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="/" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">
+          Home
+        </a>
+        <a href="#men" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">
+          Men
+        </a>
+        <a href="#women" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">
+          Women
+        </a>
+        <a href="#kids" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">
+          Kids
+        </a>
+        <a href="#contact" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium transition-colors">
+          Contact
+        </a>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden">
+        <button
+          id="mobile-menu-button"
+          class="text-gray-900 hover:text-indigo-600 focus:outline-none focus:text-indigo-600"
+          aria-label="Toggle menu"
+        >
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 border-t border-gray-200">
+        <a href="/" class="text-gray-900 hover:text-indigo-600 block px-3 py-2 text-base font-medium">
+          Home
+        </a>
+        <a href="#men" class="text-gray-900 hover:text-indigo-600 block px-3 py-2 text-base font-medium">
+          Men
+        </a>
+        <a href="#women" class="text-gray-900 hover:text-indigo-600 block px-3 py-2 text-base font-medium">
+          Women
+        </a>
+        <a href="#kids" class="text-gray-900 hover:text-indigo-600 block px-3 py-2 text-base font-medium">
+          Kids
+        </a>
+        <a href="#contact" class="text-gray-900 hover:text-indigo-600 block px-3 py-2 text-base font-medium">
+          Contact
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Mobile menu toggle functionality
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  if (mobileMenuButton && mobileMenu) {
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking on a link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  }
+</script> 

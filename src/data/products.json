@@ -1,0 +1,104 @@
+{
+  "men": [
+    {
+      "id": "m1",
+      "title": "Classic White T-Shirt",
+      "description": "Premium cotton crew neck t-shirt perfect for everyday wear",
+      "price": 29.99,
+      "image": "/images/men-tshirt.jpg",
+      "category": "men"
+    },
+    {
+      "id": "m2",
+      "title": "Slim Fit Jeans",
+      "description": "Comfortable stretch denim jeans with modern slim fit",
+      "price": 79.99,
+      "image": "/images/men-jeans.jpg",
+      "category": "men"
+    },
+    {
+      "id": "m3",
+      "title": "Casual Blazer",
+      "description": "Versatile blazer that transitions from office to evening",
+      "price": 129.99,
+      "image": "/images/men-blazer.jpg",
+      "category": "men"
+    },
+    {
+      "id": "m4",
+      "title": "Hooded Sweatshirt",
+      "description": "Cozy fleece-lined hoodie for casual comfort",
+      "price": 59.99,
+      "image": "/images/men-hoodie.jpg",
+      "category": "men"
+    }
+  ],
+  "women": [
+    {
+      "id": "w1",
+      "title": "Floral Summer Dress",
+      "description": "Lightweight cotton dress with beautiful floral pattern",
+      "price": 89.99,
+      "image": "/images/women-dress.jpg",
+      "category": "women"
+    },
+    {
+      "id": "w2",
+      "title": "High-Waist Leggings",
+      "description": "Comfortable stretch fabric leggings for active lifestyle",
+      "price": 49.99,
+      "image": "/images/women-leggings.jpg",
+      "category": "women"
+    },
+    {
+      "id": "w3",
+      "title": "Knit Cardigan",
+      "description": "Soft merino wool cardigan perfect for layering",
+      "price": 99.99,
+      "image": "/images/women-cardigan.jpg",
+      "category": "women"
+    },
+    {
+      "id": "w4",
+      "title": "Skinny Jeans",
+      "description": "Stretch denim jeans with perfect fit and comfort",
+      "price": 89.99,
+      "image": "/images/women-jeans.jpg",
+      "category": "women"
+    }
+  ],
+  "kids": [
+    {
+      "id": "k1",
+      "title": "Cartoon T-Shirt",
+      "description": "Fun and colorful t-shirt with favorite cartoon characters",
+      "price": 19.99,
+      "image": "/images/kids-tshirt.jpg",
+      "category": "kids"
+    },
+    {
+      "id": "k2",
+      "title": "Comfortable Joggers",
+      "description": "Soft cotton joggers perfect for active kids",
+      "price": 34.99,
+      "image": "/images/kids-joggers.jpg",
+      "category": "kids"
+    },
+    {
+      "id": "k3",
+      "title": "Hooded Sweatshirt",
+      "description": "Warm and cozy hoodie for chilly days",
+      "price": 39.99,
+      "image": "/images/kids-hoodie.jpg",
+      "category": "kids"
+    },
+    {
+      "id": "k4",
+      "title": "Denim Shorts",
+      "description": "Durable denim shorts for outdoor adventures",
+      "price": 24.99,
+      "image": "/images/kids-shorts.jpg",
+      "category": "kids"
+    }
+  ]
+} 
